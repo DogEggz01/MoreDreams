@@ -1,4 +1,4 @@
-# MoreDream
+# MoreDreams
 - Add more items for sleeping dream aside from fish
   - More fishes
   - Meats
