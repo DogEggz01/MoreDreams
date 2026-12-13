@@ -1,4 +1,5 @@
 # MoreDreams
+*Disclaimer: This mod is made with Opus 5.5*
 - Add more items for sleeping dream aside from fish
   - More fishes
   - Meats
